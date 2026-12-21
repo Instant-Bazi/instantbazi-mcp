@@ -4,6 +4,7 @@ Zero-dependency, deterministic **Model Context Protocol (MCP)** server and Node.
 
 - **Live Free Web Calculator (Zero Login, Unlimited Charts + PNG/CSV Export):** [https://instantbazi.com/](https://instantbazi.com/)
 - **8-Calculator Live Accuracy Benchmark & N=641 Global Hour-Flip Study:** [https://instantbazi.com/standards/](https://instantbazi.com/standards/)
+- **CERN Zenodo Open Dataset Archive (DOI):** [https://zenodo.org/records/25472619](https://zenodo.org/records/25472619) (`10.5281/zenodo.25472619`)
 - **Zi Wei Dou Shu 12-Palace Calculator:** [https://instantbazi.com/zi-wei-dou-shu/](https://instantbazi.com/zi-wei-dou-shu/)
 - **True Solar Time & 12-Shichen Converter:** [https://instantbazi.com/true-solar-time/](https://instantbazi.com/true-solar-time/)
 - **Methodology & Practitioner Profile (Sifu Xion):** [https://instantbazi.com/sifu-xion/](https://instantbazi.com/sifu-xion/)
