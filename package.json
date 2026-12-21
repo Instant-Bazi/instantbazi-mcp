@@ -1,0 +1,36 @@
+{
+  "name": "instantbazi-mcp",
+  "version": "1.0.0",
+  "description": "Zero-hallucination Classical BaZi (Four Pillars) & Zi Wei Dou Shu MCP Server with pinned IANA 2026f historical timezone/DST (1900-2035), True Solar Time, 18 Shen Sha, 8-Mansions Life Gua, and N=641 empirical benchmark.",
+  "homepage": "https://instantbazi.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Instant-Bazi/instantbazi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://instantbazi.com/standards/"
+  },
+  "bin": {
+    "instantbazi-mcp": "./bin/instantbazi-mcp.js"
+  },
+  "main": "./src/index.js",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "bazi",
+    "bazi-mcp",
+    "four-pillars",
+    "true-solar-time",
+    "zi-wei-dou-shu",
+    "chinese-astrology",
+    "iana-timezone",
+    "feng-shui",
+    "claude-mcp",
+    "cursor-mcp"
+  ],
+  "author": "Sifu Xion <https://instantbazi.com/sifu-xion/>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
