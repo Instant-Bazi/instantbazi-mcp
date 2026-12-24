@@ -57,5 +57,10 @@ Run directly with `npx` — zero API keys and zero external dependencies:
 - `asian_historical_dst_timezones.csv` — Historical DST windows and UTC offset reforms across China (`1986–1991`), Singapore & Malaysia (`1982 UTC+07:30 -> UTC+08:00`), Hong Kong, Taiwan, Japan, and South Korea.
 - `8_calculators_benchmark_2026.csv` — Verbatim browser benchmark audit across 8 popular BaZi calculators.
 
+## References & Directory Listings
+- **Cultural & Astronomical Background:** [Four Pillars Calendar (BaZi): Li Chun, Ten Gods & Solar Time — *Facts and Details*](https://factsanddetails.com/china/cat3/sub14/entry-11893.html)
+- **Empirical BaZi Research Lab (`N = 798` Real-Chart Studies):** [https://instantbazi.com/studies/](https://instantbazi.com/studies/)
+- **Astrology Tools Directory:** [InstantBaZi on AstroDir](https://astrodir.com/item/instantbazi)
+
 ## License & Attribution
 MIT License · Calibrated by **Sifu Xion** ([InstantBaZi.com](https://instantbazi.com/)).
