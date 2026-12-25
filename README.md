@@ -1,5 +1,7 @@
 # InstantBaZi MCP Server & Historical True Solar Time Benchmark (`instantbazi-mcp`)
 
+[![Instant-Bazi/instantbazi-mcp MCP server](https://glama.ai/mcp/servers/Instant-Bazi/instantbazi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Instant-Bazi/instantbazi-mcp)
+
 Zero-dependency, deterministic **Model Context Protocol (MCP)** server and Node.js engine for **Classical Zi Ping BaZi (Four Pillars of Destiny / 八字)** and **Zi Wei Dou Shu (紫微斗数)** — powered by a pinned **IANA `2026f` historical timezone & Daylight Saving Time database (`1900–2035`)**.
 
 - **Live Free Web Calculator (Zero Login, Unlimited Charts + PNG/CSV Export):** [https://instantbazi.com/](https://instantbazi.com/)
@@ -52,12 +54,23 @@ Run directly with `npx` — zero API keys and zero external dependencies:
 
 ---
 
+## Try Online on Glama & MCP Inspector
+
+`instantbazi-mcp` is listed and indexed on **[Glama MCP Servers](https://glama.ai/mcp/servers/Instant-Bazi/instantbazi-mcp)**. Before installing locally, you can visit the Glama listing to:
+
+- Browse the server's exposed BaZi & Zi Wei Dou Shu tool schemas and check its quality score: [https://glama.ai/mcp/servers/Instant-Bazi/instantbazi-mcp](https://glama.ai/mcp/servers/Instant-Bazi/instantbazi-mcp)
+- Test the server online directly in your browser using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+---
+
 ## Included Open Datasets (`/datasets`)
 - `lichun_solar_terms_1900_2100.csv` — Exact astronomical timestamps of **Li Chun** (`315°` solar longitude) from 1900 to 2100.
 - `asian_historical_dst_timezones.csv` — Historical DST windows and UTC offset reforms across China (`1986–1991`), Singapore & Malaysia (`1982 UTC+07:30 -> UTC+08:00`), Hong Kong, Taiwan, Japan, and South Korea.
 - `8_calculators_benchmark_2026.csv` — Verbatim browser benchmark audit across 8 popular BaZi calculators.
 
 ## References & Directory Listings
+- **Glama MCP Directory:** [Instant-Bazi/instantbazi-mcp on Glama](https://glama.ai/mcp/servers/Instant-Bazi/instantbazi-mcp)
+- **Engineering Benchmark Writeup (DEV Community):** [The Historical Timezone Bug Lurking in Most Astrology Apps (N = 641 Real Birth Records)](https://dev.to/hitechhamster/the-historical-timezone-bug-lurking-in-most-astrology-apps-and-what-we-found-across-641-real-birth-4jgo)
 - **Cultural & Astronomical Background:** [Four Pillars Calendar (BaZi): Li Chun, Ten Gods & Solar Time — *Facts and Details*](https://factsanddetails.com/china/cat3/sub14/entry-11893.html)
 - **Empirical BaZi Research Lab (`N = 798` Real-Chart Studies):** [https://instantbazi.com/studies/](https://instantbazi.com/studies/)
 - **Astrology Tools Directory:** [InstantBaZi on AstroDir](https://astrodir.com/item/instantbazi)
